@@ -1,0 +1,2 @@
+scenario,label,settings,n_users,n_obs,share_retweets,n_user_days,n_topic_days,stratum_accuracy,stratum_acc_tweets,stratum_acc_retweets,min_ident_gap,beta_gap12,beta_gap34,gammaR_gap13,gammaR_gap24,n_iter,burn,sampling_minutes,finished
+S3_large_panel,"Original truth, more data: 400 users x 100-120 posts",n_individuals = 400,400,44006,0.535,7966,200,0.931,0.965,0.902,0.09,0.279,0.09,0.802,0.985,25000,10000,35.0,2026-12-14T16:45:37.393

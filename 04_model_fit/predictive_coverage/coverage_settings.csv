@@ -1,0 +1,11 @@
+setting,value
+Draw range,39001:40000 (processed IDs saved separately)
+Draw count,1000
+Outcome population,"All observed W=0 rows, including each creator's first row."
+Coverage method,"Equal-tailed posterior predictive coverage: alpha/2 <= mean_draws F(Y_observed | draw, history, Z, W=0) <= 1-alpha/2. Endpoints are not computed."
+Predictive uncertainty,"Gaussian residual noise, candidate-state uncertainty, posterior coefficients, and matched saved random effects are included analytically."
+Prediction conditioning,Forecast before using current Y; observed previous Y updates the filter for later rows. Same four-state filter and normalization replay as the referenced PPC file.
+Units,"Same scale as data.Y_flat; no clipping, exponentiation, or extra multiplier."
+Interpretation,In-sample conditional predictive coverage. Not held-out validation or a confidence interval for the mean. A high coverage value alone does not imply good prediction.
+Creator identifier,"creator_index is the index in data.individual_indices, not an external author ID."
+Memory and saved predictions,"Saved per-observation posterior mean, predictive SD, CDF and coverage flags. No per-observation-by-draw prediction matrix. Source RE chunks are extracted one at a time; selected rows are disk-cached."

@@ -1,0 +1,2 @@
+scenario,label,settings,n_users,n_obs,share_retweets,n_user_days,n_topic_days,stratum_accuracy,stratum_acc_tweets,stratum_acc_retweets,n_iter,burn,sampling_minutes,finished
+S6_large_random_effects,"Larger random effects: sd y_c_t 0.15, y_i_t 0.10, w 0.25, s 0.25",sigma_y_c_t = 0.15; sigma_y_i_t = 0.1; sigma_w_i_t_tweet = 0.25; sigma_w_i_t_retweet = 0.25; sigma_s_i_t_tweet = 0.25; sigma_s_i_t_retweet = 0.25,200,22020,0.538,3982,200,0.929,0.958,0.904,25000,10000,17.2,2026-12-14T15:14:57.681

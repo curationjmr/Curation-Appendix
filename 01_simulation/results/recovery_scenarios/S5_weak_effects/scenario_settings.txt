@@ -1,0 +1,7 @@
+name: S5_weak_effects
+label: Weak signal: slopes x0.5, stratum intercept gaps x0.5, retweet-mean separation 0.4
+settings: coef_mult = 0.5; beta_intercepts = [-0.05, 0.175, 0.075, 0.275]; gamma_tweet_intercepts = [-0.1, 0.125, 0.075, 0.225]; gamma_retweet_intercepts = [0.1, 0.175, -0.075, 0.075]; retweet_delta = 0.4
+sim_seed: 1234
+n_iter: 25000
+burn: 10000
+started: 2026-12-14T14:40:36.996

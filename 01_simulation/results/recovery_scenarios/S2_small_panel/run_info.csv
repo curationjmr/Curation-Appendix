@@ -1,0 +1,2 @@
+scenario,label,settings,n_users,n_obs,share_retweets,n_user_days,n_topic_days,stratum_accuracy,stratum_acc_tweets,stratum_acc_retweets,min_ident_gap,beta_gap12,beta_gap34,gammaR_gap13,gammaR_gap24,n_iter,burn,sampling_minutes,finished
+S2_small_panel,"Original truth, less data: 100 users x 50-70 posts over 15 days",n_individuals = 100; min_T = 50; max_T = 70; n_day = 15,100,5999,0.529,1470,150,0.917,0.958,0.88,0.086,0.249,0.086,0.781,0.982,25000,10000,9.3,2026-12-14T15:57:33.130

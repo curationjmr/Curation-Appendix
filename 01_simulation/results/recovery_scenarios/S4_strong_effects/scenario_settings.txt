@@ -1,0 +1,7 @@
+name: S4_strong_effects
+label: Strong signal: slopes x2, stratum intercept gaps x2, retweet-mean separation 1.6
+settings: coef_mult = 2.0; beta_intercepts = [-0.2, 0.7, 0.3, 1.1]; gamma_tweet_intercepts = [-0.4, 0.5, 0.3, 0.9]; gamma_retweet_intercepts = [0.4, 0.7, -0.3, 0.3]; retweet_delta = 1.6
+sim_seed: 1234
+n_iter: 25000
+burn: 10000
+started: 2026-12-14T14:23:14.286

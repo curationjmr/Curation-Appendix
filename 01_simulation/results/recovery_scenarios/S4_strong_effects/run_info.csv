@@ -1,0 +1,2 @@
+scenario,label,settings,n_users,n_obs,share_retweets,n_user_days,n_topic_days,stratum_accuracy,stratum_acc_tweets,stratum_acc_retweets,n_iter,burn,sampling_minutes,finished
+S4_strong_effects,"Strong signal: slopes x2, stratum intercept gaps x2, retweet-mean separation 1.6","coef_mult = 2.0; beta_intercepts = [-0.2, 0.7, 0.3, 1.1]; gamma_tweet_intercepts = [-0.4, 0.5, 0.3, 0.9]; gamma_retweet_intercepts = [0.4, 0.7, -0.3, 0.3]; retweet_delta = 1.6",200,22020,0.581,3982,200,0.995,0.992,0.998,25000,10000,17.4,2026-12-14T14:40:36.922

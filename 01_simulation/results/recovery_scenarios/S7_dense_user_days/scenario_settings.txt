@@ -1,0 +1,7 @@
+name: S7_dense_user_days
+label: Larger random effects (as S6) with ~22 posts per user-day (5 days instead of 20)
+settings: n_day = 5; sigma_y_c_t = 0.15; sigma_y_i_t = 0.1; sigma_w_i_t_tweet = 0.25; sigma_w_i_t_retweet = 0.25; sigma_s_i_t_tweet = 0.25; sigma_s_i_t_retweet = 0.25
+sim_seed: 1234
+n_iter: 25000
+burn: 10000
+started: 2026-12-14T16:55:52.045

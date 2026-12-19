@@ -1,0 +1,2 @@
+scenario,label,settings,n_users,n_obs,share_retweets,n_user_days,n_topic_days,stratum_accuracy,stratum_acc_tweets,stratum_acc_retweets,n_iter,burn,sampling_minutes,finished
+S1_baseline,Original truth and panel (200 users x 100-120 posts),original settings,200,22020,0.537,3982,200,0.932,0.963,0.906,25000,10000,29.9,2026-12-14T13:32:42.738
